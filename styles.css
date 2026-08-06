@@ -46,28 +46,26 @@ nav {
     background:white;
 }
 .contenedor_info{
-    width: 80%;
-    max-width: 1280px;
+    width: 100%;
+    max-width: 1500px;
     margin: auto;
 }
 .info1{
-    width: 50.00%;
-    height: 150px%;
+    width: 33.33%;
+    height: 320%;
     border: 1px solid black;
     float: left;
     background: white;
 }
 .info2{
-    width: 50.00%;
-    height: 150px%;
-    border: 1px solid black;
+    width: 33.33%;
+    height: 320%;
     float: left;
     background: white;
 }
 .info3{
-    width: 50.00%;
-    height: 150px%;
-    border: 1px solid black;
+    width: 33.33%;
+    height: 320%;
     float: left;
     background: white;
 }
